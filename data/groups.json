@@ -1,5 +1,24 @@
 [
   {
+    "id": "forexlive-telegram",
+    "title": "ForexLive Real-Time Wire",
+    "platform": "Telegram",
+    "category": "Forex Trading",
+    "memberCount": "68,000+ members",
+    "description": "Fastest real-time economic headline wire on Telegram, monitoring central bank speeches, flash PMI releases, and currency moves.",
+    "joinUrl": "https://t.me/forexlive",
+    "tags": [
+      "forexlive",
+      "telegram",
+      "news",
+      "economic"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-07"
+  },
+  {
     "id": "stockmarket-discord",
     "title": "Global Markets & FX Discord",
     "platform": "Discord",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-06"
   },
   {
@@ -853,24 +872,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "forexlive-telegram",
-    "title": "ForexLive Real-Time Wire",
-    "platform": "Telegram",
-    "category": "Forex Trading",
-    "memberCount": "68,000+ members",
-    "description": "Fastest real-time economic headline wire on Telegram, monitoring central bank speeches, flash PMI releases, and currency moves.",
-    "joinUrl": "https://t.me/forexlive",
-    "tags": [
-      "forexlive",
-      "telegram",
-      "news",
-      "economic"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "technicalanalysis-reddit",
