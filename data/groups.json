@@ -1,5 +1,24 @@
 [
   {
+    "id": "options-discord",
+    "title": "Options & FX Volatility Guild",
+    "platform": "Discord",
+    "category": "Forex Trading",
+    "memberCount": "45,000+ members",
+    "description": "Community of derivatives and FX traders discussing implied volatility, risk reversal strategies, and multi-market hedging.",
+    "joinUrl": "https://www.reddit.com/r/options/",
+    "tags": [
+      "options",
+      "discord",
+      "volatility",
+      "hedging"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-09"
+  },
+  {
     "id": "technicalanalysis-reddit",
     "title": "r/technicalanalysis Community",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-08"
   },
   {
@@ -891,24 +910,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "options-discord",
-    "title": "Options & FX Volatility Guild",
-    "platform": "Discord",
-    "category": "Forex Trading",
-    "memberCount": "45,000+ members",
-    "description": "Community of derivatives and FX traders discussing implied volatility, risk reversal strategies, and multi-market hedging.",
-    "joinUrl": "https://www.reddit.com/r/options/",
-    "tags": [
-      "options",
-      "discord",
-      "volatility",
-      "hedging"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "priceaction-telegram",
