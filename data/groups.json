@@ -1,5 +1,24 @@
 [
   {
+    "id": "finance-discord",
+    "title": "Finance & Trading Network",
+    "platform": "Discord",
+    "category": "Prop Firm Challenges",
+    "memberCount": "62,000+ members",
+    "description": "Discord community covering institutional proprietary trading firms, risk parameters, funded account guidelines, and trader scaling plans.",
+    "joinUrl": "https://www.reddit.com/r/personalfinance/",
+    "tags": [
+      "finance",
+      "discord",
+      "propfirm",
+      "trading"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-18"
+  },
+  {
     "id": "propfirms-reddit",
     "title": "r/PropFirms Community",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-14"
   },
   {
@@ -948,24 +967,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "finance-discord",
-    "title": "Finance & Trading Network",
-    "platform": "Discord",
-    "category": "Prop Firm Challenges",
-    "memberCount": "62,000+ members",
-    "description": "Discord community covering institutional proprietary trading firms, risk parameters, funded account guidelines, and trader scaling plans.",
-    "joinUrl": "https://www.reddit.com/r/personalfinance/",
-    "tags": [
-      "finance",
-      "discord",
-      "propfirm",
-      "trading"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "ftmo-telegram",
