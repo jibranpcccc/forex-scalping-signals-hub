@@ -1,5 +1,24 @@
 [
   {
+    "id": "ftmo-telegram",
+    "title": "FTMO Traders & Scalpers Network",
+    "platform": "Telegram",
+    "category": "Prop Firm Challenges",
+    "memberCount": "35,000+ members",
+    "description": "Community channel for traders taking FTMO and prop firm challenges, sharing passing strategies, risk calculators, and payout updates.",
+    "joinUrl": "https://t.me/ftmotraders",
+    "tags": [
+      "ftmo",
+      "telegram",
+      "propfirm",
+      "challenges"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-21"
+  },
+  {
     "id": "finance-discord",
     "title": "Finance & Trading Network",
     "platform": "Discord",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-18"
   },
   {
@@ -967,24 +986,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "ftmo-telegram",
-    "title": "FTMO Traders & Scalpers Network",
-    "platform": "Telegram",
-    "category": "Prop Firm Challenges",
-    "memberCount": "35,000+ members",
-    "description": "Community channel for traders taking FTMO and prop firm challenges, sharing passing strategies, risk calculators, and payout updates.",
-    "joinUrl": "https://t.me/ftmotraders",
-    "tags": [
-      "ftmo",
-      "telegram",
-      "propfirm",
-      "challenges"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "scalping-reddit",
