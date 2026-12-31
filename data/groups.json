@@ -1,5 +1,24 @@
 [
   {
+    "id": "investing-discord",
+    "title": "Market Investors & Traders Guild",
+    "platform": "Discord",
+    "category": "Forex Trading",
+    "memberCount": "105,000+ members",
+    "description": "Broad trading Discord guild featuring dedicated forex and macro trading channels, mentorship streams, and technical reviews.",
+    "joinUrl": "https://www.reddit.com/r/investing/",
+    "tags": [
+      "investing",
+      "discord",
+      "forex",
+      "mentorship"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-31"
+  },
+  {
     "id": "currencytrading-reddit",
     "title": "r/CurrencyTrading Community",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-29"
   },
   {
@@ -1062,24 +1081,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "investing-discord",
-    "title": "Market Investors & Traders Guild",
-    "platform": "Discord",
-    "category": "Forex Trading",
-    "memberCount": "105,000+ members",
-    "description": "Broad trading Discord guild featuring dedicated forex and macro trading channels, mentorship streams, and technical reviews.",
-    "joinUrl": "https://www.reddit.com/r/investing/",
-    "tags": [
-      "investing",
-      "discord",
-      "forex",
-      "mentorship"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "financial-markets-whatsapp",
