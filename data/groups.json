@@ -1,5 +1,24 @@
 [
   {
+    "id": "financial-markets-whatsapp",
+    "title": "Financial Markets & FX Pulse",
+    "platform": "WhatsApp",
+    "category": "Forex Trading",
+    "memberCount": "950,000+ followers",
+    "description": "Verified WhatsApp channel delivering daily market opening summaries, forex volatility alerts, and key central bank updates directly to your feed.",
+    "joinUrl": "https://whatsapp.com/channel/0029Va5f7vN7YSd1fG7k341d",
+    "tags": [
+      "whatsapp",
+      "forex",
+      "markets",
+      "pulse"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2027-01-02"
+  },
+  {
     "id": "investing-discord",
     "title": "Market Investors & Traders Guild",
     "platform": "Discord",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-31"
   },
   {
@@ -1081,24 +1100,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "financial-markets-whatsapp",
-    "title": "Financial Markets & FX Pulse",
-    "platform": "WhatsApp",
-    "category": "Forex Trading",
-    "memberCount": "950,000+ followers",
-    "description": "Verified WhatsApp channel delivering daily market opening summaries, forex volatility alerts, and key central bank updates directly to your feed.",
-    "joinUrl": "https://whatsapp.com/channel/0029Va5f7vN7YSd1fG7k341d",
-    "tags": [
-      "whatsapp",
-      "forex",
-      "markets",
-      "pulse"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "orderflow-reddit",
